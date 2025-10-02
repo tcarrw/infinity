@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en" data-page="home">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PLNT • Infinity — Cantor, Choice, and the Paradox That Bites Back</title>
+<meta name="description" content="Landing page for the Cantor • Choice • Banach–Tarski mini-site. A sassy, PhD-level editorial: why Cantor was right and Kronecker’s neo-arithmetical gatekeeping aged poorly.">
+<style>
+  :root{
+    --bg:#0B0F19; --ink:#E6EAF2; --muted:#94A3B8; --line:rgba(255,255,255,.12);
+    --card:#0F1524; --accent:#A4E8FF; --accent2:#7dd3fc; --warn:#fca5a5; --ok:#86efac; --note:#fde68a;
+    --tile:#111831;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial}
+  a{color:var(--accent);text-decoration:none}
+
+  /* Mini-site top nav */
+  .sitebar{position:sticky;top:0;z-index:20;background:rgba(11,15,25,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .sitebar .wrap{display:flex;align-items:center;justify-content:space-between;padding:10px 20px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.2px}
+  .brand .dot{width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,#A4E8FF,#7dd3fc)}
+  nav ul{display:flex;gap:8px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  nav a{display:inline-block;padding:8px 12px;border-radius:10px;border:1px solid var(--line);color:var(--ink)}
+  nav a:hover{background:rgba(164,232,255,.08)}
+  nav a.active{background:rgba(164,232,255,.14);border-color:rgba(164,232,255,.35)}
+
+  .wrap{max-width:980px;margin:0 auto;padding:20px}
+  header .title{font-size:30px;font-weight:800;letter-spacing:.2px}
+  header .subtitle{color:var(--muted);margin:4px 0}
+  header .meta{font-size:14px;color:var(--muted)}
+  .comet{height:6px;background:linear-gradient(90deg,rgba(164,232,255,.25),rgba(125,211,252,.05) 70%,transparent)}
+
+  .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;margin-top:18px}
+  .tile{grid-column:span 4;background:var(--tile);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+  .tile h3{margin:4px 0 0 0;font-size:18px}
+  .tile p{margin:0;color:var(--muted)}
+  .tile a.cta{margin-top:6px;display:inline-block;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:rgba(164,232,255,.08)}
+  .tile a.cta:hover{background:rgba(164,232,255,.14)}
+  @media (max-width:900px){ .tile{grid-column:span 6} }
+  @media (max-width:600px){ .tile{grid-column:span 12} }
+
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin:18px 0}
+  h2{margin:22px 0 10px 0;font-size:22px}
+  h3{margin:18px 0 8px 0;font-size:18px}
+  .pull{background:#0c182e;border:1px solid #10203e;border-radius:12px;padding:14px;margin:12px 0}
+  .remark{color:#7dd3fc;font-style:italic;margin-top:8px}
+  .fig{background:#0b1426;border:1px solid #132243;border-radius:12px;padding:14px;margin:12px 0}
+  .fig .cap{color:var(--muted);font-size:13px;margin-top:6px}
+  .tag{display:inline-block;font-size:12px;color:#0b1324;background:var(--note);padding:.15rem .45rem;border-radius:6px;margin-left:.35rem}
+
+  footer{color:var(--muted);font-size:14px;padding:28px 0;border-top:1px solid var(--line)}
+
+  @media print {
+    .sitebar,.comet{display:none!important}
+    body{background:#fff;color:#000}
+    .card,.fig,.tile{border:1px solid #ccc;background:#fff;break-inside:avoid}
+    a{color:#000;text-decoration:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- Top Nav -->
+<div class="sitebar">
+  <div class="wrap">
+    <div class="brand"><span class="dot"></span><span>PLNT • Infinity</span></div>
+    <nav aria-label="Site">
+      <ul>
+        <!-- EDIT these hrefs to your real domains/paths -->
+        <li><a id="nav-cantor" href="https://cantor.plnt.earth/">Cantor Infinity</a></li>
+        <li><a id="nav-choice" href="https://choice.plnt.earth/">Axiom of Choice</a></li>
+        <li><a id="nav-banach" href="https://banach.plnt.earth/">Banach–Tarski</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <div class="title">Infinity, With Attitude</div>
+    <p class="subtitle">Cantor was right. Kronecker’s gatekeeping aged like milk. Here’s the math—and the spice.</p>
+    <p class="meta">index — PLNT • Infinity — October 2025</p>
+    <div class="comet"></div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- Feature tiles -->
+  <section class="grid" aria-label="Site sections">
+    <article class="tile">
+      <h3>Cantor’s Infinity</h3>
+      <p>Power sets outrun their parents. The reals refuse to be listed. Infinity comes in strata, not a monolith.</p>
+      <a class="cta" href="https://cantor.plnt.earth/">Open →</a>
+    </article>
+    <article class="tile">
+      <h3>Axiom of Choice</h3>
+      <p>Well-orderings, Zorn, Tychonoff—and the price of nonconstructive existence. Choose your universe.</p>
+      <a class="cta" href="https://choice.plnt.earth/">Open →</a>
+    </article>
+    <article class="tile">
+      <h3>Banach–Tarski</h3>
+      <p>Accept AC, get paradoxical decompositions in ℝ³. Reject AC, keep your volumes cozy. Pick your poison.</p>
+      <a class="cta" href="https://banach.plnt.earth/">Open →</a>
+    </article>
+  </section>
+
+  <!-- Sassy editorial, PhD-level -->
+  <section class="card">
+    <h2>Why Cantor Was Right (and Kronecker Wasn’t)</h2>
+
+    <div class="pull">
+      <strong>Thesis.</strong> Cantor’s transfinite arithmetic is not a romantic fever dream; it’s a theorem factory. From <em>|A| &lt; |𝒫(A)|</em> to the uncountability of ℝ and the Cantor–Bernstein–Schröder bijection criterion, the landscape is internally coherent, wildly productive, and—crucially—axiomatically explicit.
+    </div>
+
+    <h3>1) Diagonalization doesn’t ask your permission</h3>
+    <p>
+      Cantor’s diagonal is surgical: assume a list, flip the diagonal, obtain a witness that evades enumeration. No mysticism, just a <em>definable</em> construction forcing strict inequality <em>|A| &lt; |𝒫(A)|</em>. You can dislike the conclusion; you don’t get to deny the proof.
+    </p>
+
+    <h3>2) The arithmetic of size needs more than integers</h3>
+    <p>
+      Kronecker’s mantra—“God made the integers; all else is the work of man”—was a fine bumper sticker and a dreadful research program. Arithmetic on finite numerals can’t capture the combinatorics of infinite <em>structure</em>. Cardinal comparison, injections/bijections, and power-set growth are not optional flourishes; they’re the invariant content of size in the large.
+    </p>
+
+    <h3>3) Axioms are a feature, not a bug</h3>
+    <p>
+      The set-theoretic house learned from the early paradoxes and installed structural beams: ZF, Choice, Replacement, Foundation. ZFC says exactly what exists and what doesn’t. That’s the opposite of hand-wavy: it’s falsifiable, model-theoretically analyzable, and remarkably robust. If you want a different physics of sets, great—state your axioms (AD, large cardinals) and own the consequences.
+    </p>
+
+    <h3>4) Utility check: receipts everywhere</h3>
+    <p>
+      From topology (Tychonoff) to algebra (Hamel bases, maximal ideals via Zorn) to analysis (Hahn–Banach), Cantorian set theory powers daily mathematics. That’s not metaphysics; that’s muscle.
+    </p>
+
+    <div class="pull">
+      <strong>Verdict.</strong> Cantor brought proofs; Kronecker brought posture. History grades on theorems.
+    </div>
+
+    <p class="remark">Historical note: Leopold Kronecker’s finitist stance was influential, sometimes insightful, and often obstructive toward set theory. Our critique targets that <em>program</em>, not the person. The math moved on—and got sharper doing it.</p>
+  </section>
+
+  <!-- Visual bite: diagonal + “gatekeeping gauge” -->
+  <section class="fig" aria-label="Cantor vs. Gatekeeping">
+    <svg viewBox="0 0 980 220" width="100%" role="img">
+      <rect x="0" y="0" width="980" height="220" rx="12" fill="#081124"/>
+      <!-- Left: tiny diagonal vignette -->
+      <g transform="translate(40,20)">
+        <text x="0" y="0" fill="#9fb7d3" font-size="12">Cantor’s diagonal (toy 5×5)</text>
+        <g font-size="11" fill="#cde3ff" text-anchor="middle">
+          <!-- grid -->
+          <g>
+            <rect x="0" y="20" width="40" height="24" fill="none" stroke="#4a688a"/><text x="20" y="38">0/1</text>
+            <rect x="40" y="20" width="40" height="24" fill="none" stroke="#4a688a"/><text x="60" y="38">0/1</text>
+            <rect x="80" y="20" width="40" height="24" fill="none" stroke="#4a688a"/><text x="100" y="38">0/1</text>
+            <rect x="120" y="20" width="40" height="24" fill="none" stroke="#4a688a"/><text x="140" y="38">0/1</text>
+            <rect x="160" y="20" width="40" height="24" fill="none" stroke="#4a688a"/><text x="180" y="38">0/1</text>
+
+            <rect x="0" y="44" width="40" height="24" fill="none" stroke="#4a688a"/><text x="20" y="62">0/1</text>
+            <rect x="40" y="44" width="40" height="24" fill="none" stroke="#4a688a"/><text x="60" y="62">0/1</text>
+            <rect x="80" y="44" width="40" height="24" fill="none" stroke="#4a688a"/><text x="100" y="62">0/1</text>
+            <rect x="120" y="44" width="40" height="24" fill="none" stroke="#4a688a"/><text x="140" y="62">0/1</text>
+            <rect x="160" y="44" width="40" height="24" fill="none" stroke="#4a688a"/><text x="180" y="62">0/1</text>
+
+            <rect x="0" y="68" width="40" height="24" fill="none" stroke="#4a688a"/><text x="20" y="86">0/1</text>
+            <rect x="40" y="68" width="40" height="24" fill="none" stroke="#4a688a"/><text x="60" y="86">0/1</text>
+            <rect x="80" y="68" width="40" height="24" fill="none" stroke="#4a688a"/><text x="100" y="86">0/1</text>
+            <rect x="120" y="68" width="40" height="24" fill="none" stroke="#4a688a"/><text x="140" y="86">0/1</text>
+            <rect x="160" y="68" width="40" height="24" fill="none" stroke="#4a688a"/><text x="180" y="86">0/1</text>
+
+            <rect x="0" y="92" width="40" height="24" fill="none" stroke="#4a688a"/><text x="20" y="110">0/1</text>
+            <rect x="40" y="92" width="40" height="24" fill="none" stroke="#4a688a"/><text x="60" y="110">0/1</text>
+            <rect x="80" y="92" width="40" height="24" fill="none" stroke="#4a688a"/><text x="100" y="110">0/1</text>
+            <rect x="120" y="92" width="40" height="24" fill="none" stroke="#4a688a"/><text x="140" y="110">0/1</text>
+            <rect x="160" y="92" width="40" height="24" fill="none" stroke="#4a688a"/><text x="180" y="110">0/1</text>
+          </g>
+        </g>
+        <g stroke="#fca5a5" stroke-width="3">
+          <line x1="0" y1="20" x2="40" y2="44"/>
+          <line x1="40" y1="44" x2="80" y2="68"/>
+          <line x1="80" y1="68" x2="120" y2="92"/>
+          <line x1="120" y1="92" x2="160" y2="116"/>
+        </g>
+      </g>
+
+      <!-- Right: gatekeeping gauge -->
+      <g transform="translate(520,30)">
+        <text x="0" y="0" fill="#9fb7d3" font-size="12">Gatekeeping Gauge</text>
+        <rect x="0" y="20" width="420" height="40" rx="8" fill="none" stroke="#4a688a"/>
+        <rect x="0" y="20" width="300" height="40" rx="8" fill="rgba(134,239,172,.18)" stroke="#86efac"/>
+        <text x="10" y="48" fill="#86efac" font-size="12">Proofs, models, axioms</text>
+        <text x="320" y="48" fill="#fca5a5" font-size="12">“Only integers are real math”</text>
+      </g>
+    </svg>
+    <div class="cap">Cantor brings diagonal certainty; gatekeeping brings a moving goalpost.</div>
+  </section>
+
+  <!-- Quick links / rationale -->
+  <section class="card">
+    <h2>Choose Your Universe</h2>
+    <ul class="list">
+      <li><strong>ZFC:</strong> Choice accepted → Banach–Tarski holds; CH undecidable; utility maximal.</li>
+      <li><strong>ZF + DC:</strong> Tamer reals; many theorems survive; BT out of reach.</li>
+      <li><strong>ZF + AD (strong set-of-reals theory):</strong> All sets of reals measurable; no BT; cardinal arithmetic re-architected.</li>
+    </ul>
+    <p class="remark">None of this is vibes. It’s model theory, consistency strength, and theorems that either go through—or they don’t.</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2025 Tristan White — PLNT • Infinity mini-site. Single-file HTML. No trackers.</div>
+</footer>
+
+<script>
+  // Highlight nothing in nav (landing), or set an active state if you want:
+  // document.getElementById('nav-cantor').classList.add('active');
+</script>
+</body>
+</html>
